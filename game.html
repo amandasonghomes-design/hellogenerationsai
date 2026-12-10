@@ -8,9 +8,12 @@
 <meta name="theme-color" content="#F3F8FF">
 <link rel="icon" type="image/png" href="/media/logo-mark.png"><link rel="apple-touch-icon" href="/media/logo-mark.png">
 <link rel="stylesheet" href="/assets/style.css">
-<style>.gamebox{width:100%;border:0;display:block;min-height:420px;border-radius:14px}.minigame{display:flex;gap:14px;align-items:center;margin-top:22px;max-width:460px;padding:12px}
-.minigame img{width:132px;aspect-ratio:16/9;object-fit:cover;border-radius:10px;flex:none;image-rendering:pixelated}
-.minigame h3{margin:0 0 4px;font-size:17px}.minigame p{font-size:13px}
+<style>.gamebox{width:100%;border:0;display:block;min-height:420px;border-radius:14px}.minigame{display:block;margin-top:14px;max-width:520px;padding:0;overflow:hidden}
+.minigame .shot{position:relative;aspect-ratio:16/9;background:#8cc6f0}
+.minigame .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0;image-rendering:pixelated}
+.minigame .play{position:absolute;right:12px;bottom:12px;background:#e0442f;color:#fff;font-weight:700;font-size:14px;padding:7px 16px;border-radius:999px;box-shadow:0 3px 0 #7a1a10}
+.minigame .txt{padding:14px 18px 16px}
+.minigame h3{margin:0 0 4px;font-size:19px}.minigame p{font-size:14px;margin:0}
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -29,7 +32,7 @@
   <iframe class="gamebox" id="derby" src="/doodle-derby?embed" title="Doodle Derby 赛马游戏" loading="lazy"></iframe>
   <p style="margin-top:12px;color:var(--muted,#5b6b86);font-size:13px">这个小游戏由 AI 帮忙做成，纯娱乐。画的马不会被上传或保存。</p>
   <h2 style="margin:30px 0 0;font-size:18px">更多小游戏</h2>
-  <a class="card minigame" href="/dragon-kid" target="_blank" rel="noopener"><img src="/media/dragon-kid-poster.jpg" alt="龙和小孩游戏画面" width="640" height="360" loading="lazy"><div><h3>龙和小孩 Dragon &amp; Kid</h3><p>带着小龙走森林，收集金币，喷火打史莱姆。点一下，在新页面开玩 →</p></div></a>
+  <a class="card minigame" href="/dragon-kid" target="_blank" rel="noopener"><div class="shot"><img src="/media/dragon-kid-poster.jpg" alt="龙和小孩游戏画面" loading="lazy"><span class="play">▶ 开始玩</span></div><div class="txt"><h3>龙和小孩 Dragon &amp; Kid</h3><p>带着小龙走森林，收集金币，喷火打史莱姆。点一下，在新页面开玩。</p></div></a>
 </div></section>
 </main>
 
