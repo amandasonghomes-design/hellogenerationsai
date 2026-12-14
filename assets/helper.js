@@ -6,7 +6,7 @@
     { k: /suno|歌曲|音乐|作曲|写歌|歌词|赞美|唱/i, t: '想做 AI 歌曲？Quick Guide 里有用 Suno 做歌的五步流程，AI 歌曲页可以听大家的作品，也欢迎你投稿～', l: [['Suno 五步', '/guide#song'], ['AI 歌曲', '/songs']] },
     { k: /视频|影片|短片|剪辑|动画|muse|runway|可灵|sora/i, t: '做 AI 视频：先写脚本、再生成画面、最后剪辑，Quick Guide 里有五步流程。AI 视频页有社员的作品和教学视频。', l: [['视频五步', '/guide#video'], ['AI 视频', '/videos']] },
     { k: /网站|网页|上线|github|vercel|域名|部署|做站/i, t: '不会写程序也能做网站：用 AI 写页面，放到 GitHub，再用 Vercel 免费上线。步骤都写在“AI 做网站”页里。', l: [['AI 做网站', '/website']] },
-    { k: /表情包|贴纸|sticker|meme|gif/i, t: '做表情包和 GIF：Quick Guide 里有 ChatGPT 照片转表情包的步骤和两个可复制的提示词。', l: [['表情包提示词', '/guide#sticker']] },
+    { k: /表情包|贴纸|sticker|meme|gif/i, t: '做表情包和 GIF：Quick Guide 里有 ChatGPT 照片转表情包的步骤和两个可复制的提示词。', l: [['表情包提示词', '/#sticker']] },
     { k: /prompt|提示词|指令|怎么问|怎么写.*ai/i, t: '好的 Prompt 要说清楚：你是谁／要做什么／给谁看／格式与限制。Quick Guide 的 Prompt 部分有公式，西部牛仔小猫页有一份完整的视频提示词范例。', l: [['Prompt 公式', '/guide#prompt'], ['提示词范例', '/cat-prompt']] },
     { k: /agent|智能体|代理/i, t: 'AI Agent 不只是聊天，它能自己拆步骤、调用工具去完成任务。Quick Guide 里有简单的说明。', l: [['AI Agent', '/guide#agent']] },
     { k: /创业|赚钱|副业|opc|一人公司|接案/i, t: '创业不一定要会写程序：找一个真实的小问题，用 AI 做出原型去验证。OPC（一人公司）和五个方向都在 AI 创业页。', l: [['AI 创业', '/startup']] },

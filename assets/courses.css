@@ -48,3 +48,4 @@
 .tipfeat .box{grid-template-columns:1fr 1fr}.tipfeat .prompt{margin-top:0}.tipfeat .prompt p{font-size:15px}
 @media(max-width:760px){.tipfeat .box{grid-template-columns:1fr}}
 .tipfeat .prompt p{color:#EEF3FF;margin:0 0 44px}
+.home-sticker{padding-top:8px}.home-sticker .wrap{background:var(--card);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.9);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}.home-sticker h2{margin:4px 0 8px}
