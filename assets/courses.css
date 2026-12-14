@@ -44,3 +44,7 @@
 
 .feature+.feature{padding-top:0}
 .feature .pill.sky{background:#EAF2FF}
+
+.tipfeat .box{grid-template-columns:1fr 1fr}.tipfeat .prompt{margin-top:0}.tipfeat .prompt p{font-size:15px}
+@media(max-width:760px){.tipfeat .box{grid-template-columns:1fr}}
+.tipfeat .prompt p{color:#EEF3FF;margin:0 0 44px}
